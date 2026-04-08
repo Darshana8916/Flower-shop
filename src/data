@@ -1,0 +1,16 @@
+[
+  {
+    "id": 1,
+    "name": "Rose",
+    "price": 10,
+    "color": "red",
+    "image": "/images/rose.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tulip",
+    "price": 8,
+    "color": "yellow",
+    "image": "/images/tulip.jpg"
+  }
+]
