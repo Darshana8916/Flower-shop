@@ -1,0 +1,30 @@
+[
+  {
+    "id": 1,
+    "name": "Rose",
+    "price": 10,
+    "color": "Red",
+    "image": "rose.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Tulip",
+    "price": 8,
+    "color": "Yellow",
+    "image": "tulip.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Sunflower",
+    "price": 12,
+    "color": "Golden",
+    "image": "Sunflower.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Lavender",
+    "price": 14,
+    "color": "Purple",
+    "image": "Lavender.jpg"
+  }
+]
